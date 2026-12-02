@@ -19,8 +19,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "KoahAds",
-            url: "https://github.com/koahlabs/swift-package-manager-koah-ads/releases/download/1.2.0/KoahSDK-1.2.0.zip",
-            checksum: "4e458263fe58952adbba00ff1bfbf0887f9e4bb17ee0b4ceb818ddb9e16a2873"
+            url: "https://github.com/koahlabs/swift-package-manager-koah-ads/releases/download/1.3.0/KoahSDK-1.3.0.zip",
+            checksum: "b496e55c8d71b46067c2e7a3fc162d4c8003161de6aa2cb2e464837f6494adda"
         ),
         .target(
             name: "KoahAdsTarget",
